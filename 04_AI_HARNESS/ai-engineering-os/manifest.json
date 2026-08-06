@@ -1,0 +1,169 @@
+{
+  "schema_version": "2.0.0",
+  "package_id": "ai-engineering-os",
+  "package_version": "0.2.0-draft",
+  "status": "draft-not-deployed",
+  "activation": "none",
+  "normative_documents": [
+    "core/ENGINEERING_PRINCIPLES.md",
+    "core/CORE_CONTRACT.md",
+    "core/METHOD_PROFILE_CONTRACT.md",
+    "core/PROJECT_ADAPTER_CONTRACT.md",
+    "core/REVIEW_AND_APPROVAL.md",
+    "ADOPTION_GUIDE.md",
+    "schemas/package-manifest.schema.json",
+    "schemas/project-profile.schema.json",
+    "schemas/task-contract.schema.json",
+    "schemas/review-record.schema.json",
+    "schemas/approval-record.schema.json"
+  ],
+  "distributions": [
+    {
+      "platform": "portable-agents",
+      "path": "distributions/portable/AGENTS.template.md",
+      "active": false
+    },
+    {
+      "platform": "github-copilot",
+      "path": "distributions/github-copilot",
+      "active": false
+    }
+  ],
+  "review_policy": {
+    "detailed_review_minimum": 95,
+    "category_minimum": 18,
+    "final_evaluation_minimum": 95,
+    "maximum_unresolved_blocking": 0,
+    "human_approval_required": true
+  },
+  "integrity": {
+    "algorithm": "SHA-256",
+    "canonicalization_id": "aieng-text-v1",
+    "artifact_set_digest": "sha256:5c6dfde5518170f140f7051bf1a72d0dd54d178e5667a287002f76ef3eb3c998",
+    "artifacts": [
+      {
+        "path": ".gitattributes",
+        "sha256": "sha256:a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9"
+      },
+      {
+        "path": "ADOPTION_GUIDE.md",
+        "sha256": "sha256:d97ac36bf6a40337ae35085f018a0b0e5f0d806c7647a4f72c5201518f57567c"
+      },
+      {
+        "path": "README.md",
+        "sha256": "sha256:bb2cfc63b7894453c30785c5f0ddd5254b9af38bbc30067d59e890c701e29079"
+      },
+      {
+        "path": "core/CORE_CONTRACT.md",
+        "sha256": "sha256:f310b4bf43313f00ac9b64f3411604b60480eb891fe61e36df42dd5fcb6d89fa"
+      },
+      {
+        "path": "core/ENGINEERING_PRINCIPLES.md",
+        "sha256": "sha256:1127232b8416ab4e799255d08f64d6296cc00e97a535b24e2b4e7717a5df421d"
+      },
+      {
+        "path": "core/METHOD_PROFILE_CONTRACT.md",
+        "sha256": "sha256:ef2b0fe875403a8838a7ba42cf2a4ce06714c6d6369ec946768167394b3d6b90"
+      },
+      {
+        "path": "core/PROJECT_ADAPTER_CONTRACT.md",
+        "sha256": "sha256:3e9b78f0d91fbbba581c07499e14442f5a7715a4c8bd73ab65935271bfbcca0b"
+      },
+      {
+        "path": "core/REVIEW_AND_APPROVAL.md",
+        "sha256": "sha256:1032ca5e95d2d95a5899bbacf43255846d8825771b0ccd60cca779f5bdc11182"
+      },
+      {
+        "path": "distributions/github-copilot/ai-engineering.agent.md",
+        "sha256": "sha256:4a28f29b768359162388275f513c1d500541d5cdc5d29cddb5e1bf20b90de866"
+      },
+      {
+        "path": "distributions/github-copilot/copilot-instructions.template.md",
+        "sha256": "sha256:3e4fa4c26537a732660477b5eed92e6246c61cc1cffad11a44a79960807bb74f"
+      },
+      {
+        "path": "distributions/github-copilot/final-evaluation.agent.md",
+        "sha256": "sha256:386186c72ca660833fb10a3f8cdec79daccb1069bd7413721aafb3e2411164d7"
+      },
+      {
+        "path": "distributions/github-copilot/independent-review.agent.md",
+        "sha256": "sha256:fe4b4fe847c20ca0c347ef256f43d5a1e3e66b2cd1bc9cb6b5fbd2985a59bfb5"
+      },
+      {
+        "path": "distributions/github-copilot/project-engineering.agent.template.md",
+        "sha256": "sha256:a4603976c71a5f83dc55c12ef03a54ed424b97d1e5330e5f731880968ca3a67b"
+      },
+      {
+        "path": "distributions/portable/AGENTS.template.md",
+        "sha256": "sha256:a4d2fb3f6ad83071da22485e5a89a76c4d0aeeabc8d3f6844daf59af1536cb64"
+      },
+      {
+        "path": "schemas/approval-record.schema.json",
+        "sha256": "sha256:201aad3691765e3220194486c15d7ab2d908528270c580434e0cadf69b3a7cbc"
+      },
+      {
+        "path": "schemas/package-manifest.schema.json",
+        "sha256": "sha256:f02dd07c12029e0a4c1c1807f164ac46a48d7819f5dedcd40aff478b3e3236e5"
+      },
+      {
+        "path": "schemas/project-profile.schema.json",
+        "sha256": "sha256:11fa455d2416e1694ed5eb77f041d3ee4926566055fbfa589a95922075ee358b"
+      },
+      {
+        "path": "schemas/review-record.schema.json",
+        "sha256": "sha256:52d6b345497abeb2870a908c984d5f388b3cb5a4cea9284214f42d5ecb571bb1"
+      },
+      {
+        "path": "schemas/task-contract.schema.json",
+        "sha256": "sha256:f09eda8f3dfdd173704d77278b8dd26aefe7158d1e1f96fd5f36703ee6b697a0"
+      },
+      {
+        "path": "templates/approval-record.template.json",
+        "sha256": "sha256:d42508d924ad108316d67c1ccd2213c053f76a981753d5cc8c7eab85eee6e06b"
+      },
+      {
+        "path": "templates/capability-registry.template.csv",
+        "sha256": "sha256:d90800da7afe65d3874d21e05a413808158b647db6ef941106f87c90c14c7bf2"
+      },
+      {
+        "path": "templates/project-profile.template.json",
+        "sha256": "sha256:cc662828a1d97ccf29eca3395fdafb759111b2394d4fa2ea1457bb51ec0469ff"
+      },
+      {
+        "path": "templates/review-record.template.json",
+        "sha256": "sha256:0066a8ffb7077cf6cbc1f43283f20b25662257d769a20f0acdc1e62d6c4d1a7e"
+      },
+      {
+        "path": "templates/task-contract.template.json",
+        "sha256": "sha256:eb9e6b6e81276ebbcdd0bd14d803d221eb779b46976d528cf221416fd8acbfaa"
+      },
+      {
+        "path": "tools/test-contracts.ps1",
+        "sha256": "sha256:2518913686fd72ea55635c0f77222be8e3c0e3b0e3feb59f32085dd63a197876"
+      },
+      {
+        "path": "tools/update-draft-manifest.ps1",
+        "sha256": "sha256:764c75c8a76d89c52c4c6c36ebd81dcfddb7fab3a97644353e939946894ecf37"
+      },
+      {
+        "path": "tools/verify-approval-chain.ps1",
+        "sha256": "sha256:7908ee98ab3a9ce4b0d099dabfd7ddf0005e47a17b023ccba83c0746cccf2533"
+      },
+      {
+        "path": "tools/verify-contract.ps1",
+        "sha256": "sha256:0c4613fe84d4393d237da77c4ffacfda4910d8cf98c619617e8eeb9b5eea06dd"
+      },
+      {
+        "path": "tools/verify-package.ps1",
+        "sha256": "sha256:6bbf036994989f831237ebbd15f16318eaccb6e597268b9fc747a3e86b04a06e"
+      }
+    ]
+  },
+  "trust_anchor": {
+    "type": "detached-manifest-sha256",
+    "digest_file": "manifest.sha256",
+    "project_pin_field": "core.manifest_sha256",
+    "external_pin_required": true
+  },
+  "approval_ref": null
+}

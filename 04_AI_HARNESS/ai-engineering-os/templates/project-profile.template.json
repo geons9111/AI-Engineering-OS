@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.0.0",
+  "template_only": true,
+  "project_id": "template-project",
+  "profile_version": "0.2.0-draft",
+  "status": "draft",
+  "core": {
+    "package_id": "ai-engineering-os",
+    "version": "0.2.0-draft",
+    "manifest_sha256": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "portable_contract": {
+    "path": "AGENTS.md",
+    "version": "0.2.0-draft",
+    "sha256": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "project_agent": {
+    "id": "template-project-engineering",
+    "composition_mode": "inline-profile",
+    "profile_path": ".github/agents/template-project-engineering.agent.md",
+    "profile_version": "0.2.0-draft",
+    "sha256": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+    "runtime_bindings": [
+      {
+        "runtime": "github-copilot",
+        "invocation": "inline",
+        "invocation_evidence_ref": "UNVERIFIED",
+        "status": "draft"
+      }
+    ]
+  },
+  "output": {
+    "language_policy": "match-user",
+    "language": null
+  },
+  "authority": {
+    "policy_sources": [
+      {
+        "id": "POLICY-TEMPLATE-GOVERNANCE",
+        "kind": "governance",
+        "path": "policies/TEMPLATE-governance.md",
+        "priority": 1000,
+        "revision": "UNPINNED",
+        "sha256": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "status": "draft"
+      }
+    ],
+    "canonical_sources": [
+      {
+        "id": "SOURCE-TEMPLATE-REQUIREMENTS",
+        "kind": "requirements",
+        "path": "docs/requirements/TEMPLATE.md",
+        "priority": 100,
+        "revision": "UNPINNED",
+        "sha256": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "status": "draft"
+      }
+    ]
+  },
+  "methods": [],
+  "compliance_profiles": [],
+  "skill_refs": [],
+  "requirement_id_pattern": "^[A-Z][A-Z0-9]+-REQ-[0-9]{4}$",
+  "acceptance_criterion_id_pattern": "^[A-Z][A-Z0-9]+-AC-[0-9]{4}$",
+  "artifact_roots": {
+    "task_contracts": ".ai-engineering/task-contracts",
+    "review_proposals": ".ai-engineering/review-proposals",
+    "traceability": ".ai-engineering/traceability"
+  },
+  "control_plane": {
+    "review_store_uri": "UNCONFIGURED",
+    "approval_store_uri": "UNCONFIGURED",
+    "author_write_prohibited": true,
+    "enforcement_kind": "unconfigured",
+    "enforcement_evidence_ref": "UNVERIFIED",
+    "attestation_verification_ref": "POLICY-TEMPLATE-GOVERNANCE"
+  },
+  "protected_operations": [
+    "baseline_change",
+    "external_system_write",
+    "merge_or_force_push",
+    "release_or_deploy",
+    "physical_operation",
+    "production_data_write"
+  ],
+  "required_evidence": {
+    "test_classes": [
+      "artifact-validation"
+    ],
+    "evidence_classes": [
+      "artifact-digest",
+      "detailed-review-attestation",
+      "final-evaluation-attestation"
+    ],
+    "retention_policy_ref": "POLICY-TEMPLATE-GOVERNANCE"
+  },
+  "capability_registry": {
+    "format": "ai-engineering-capability-registry-v1",
+    "path": "registries/capability-registry.csv",
+    "sha256": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+    "status": "draft",
+    "human_approver_authority_source_id": "POLICY-TEMPLATE-GOVERNANCE"
+  },
+  "capability_bindings": {
+    "author": "BINDING-AUTHOR-TEMPLATE",
+    "independent_reviewer": "BINDING-REVIEWER-TEMPLATE",
+    "final_evaluator": "BINDING-EVALUATOR-TEMPLATE",
+    "human_approver": "BINDING-HUMAN-APPROVER-TEMPLATE"
+  },
+  "approval_ref": null
+}

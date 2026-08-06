@@ -1,0 +1,46 @@
+{
+  "schema_version": "2.0.0",
+  "template_only": true,
+  "review_id": "REVIEW-TEMPLATE-0001",
+  "review_type": "detailed_review",
+  "preceding_detailed_review_id": null,
+  "target": {
+    "project_id": "template-project",
+    "task_id": "TASK-TEMPLATE-0001",
+    "revision": "UNPINNED",
+    "artifact_set_digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+    "core_manifest_sha256": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "actor_binding_id": "BINDING-REVIEWER-TEMPLATE",
+  "author_binding_id": "BINDING-AUTHOR-TEMPLATE",
+  "separate_from_author": false,
+  "control_plane_attestation": {
+    "attestation_id": "UNVERIFIED",
+    "issuer": "UNVERIFIED",
+    "store_uri": "UNCONFIGURED",
+    "verification_status": "unverified",
+    "evidence_ref": "UNVERIFIED"
+  },
+  "rubric": {
+    "requirements_traceability": 0,
+    "architecture_responsibility_extensibility": 0,
+    "feasibility_exceptions_operations": 0,
+    "verification_evidence_digital_twin": 0,
+    "security_risk_schedule": 0
+  },
+  "total_score": 0,
+  "findings": [],
+  "unresolved_blocking": 0,
+  "mandatory_status": {
+    "tests": "unverified",
+    "evidence": "unverified",
+    "schema": "unverified",
+    "traceability": "unverified",
+    "digest_match": "unverified",
+    "binding_validity": "unverified",
+    "independence": "unverified",
+    "control_plane": "unverified"
+  },
+  "recommendation": "BLOCKED",
+  "created_at": "1970-01-01T00:00:00Z"
+}

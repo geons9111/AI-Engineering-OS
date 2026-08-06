@@ -24,6 +24,14 @@ AI Harnessの構成、各Agentの詳細、プロンプトエンジニアリン�
 7. [07_DECISION_SUPPORT_AGENT.md](07_DECISION_SUPPORT_AGENT.md) — Decision Support Agent
 8. [08_PROMPT_ENGINEERING.md](08_PROMPT_ENGINEERING.md) — プロンプトエンジニアリング
 9. [09_AI_HARNESS_SUMMARY.md](09_AI_HARNESS_SUMMARY.md) — AI Harness Summary
+10. [10_AI_ENGINEERING_OS.md](10_AI_ENGINEERING_OS.md) — モデル非依存AI Engineering OS（Draft）
+
+## 実装リファレンス
+
+モデル非依存のコア契約、プロジェクト別Agentテンプレート、95点レビューGate、
+schemaおよびtraceabilityテンプレートは
+[`ai-engineering-os/`](ai-engineering-os/README.md)にまとめています。現在は
+作成・レビュー段階であり、ユーザーまたは開発Repositoryへは未適用です。
 
 ---
 作成哲学: 本書はAIと人間の協調により作成されています。

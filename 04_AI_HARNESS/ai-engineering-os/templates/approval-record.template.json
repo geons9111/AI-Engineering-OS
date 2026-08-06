@@ -1,0 +1,40 @@
+{
+  "schema_version": "2.0.0",
+  "template_only": true,
+  "approval_id": "APPROVAL-TEMPLATE-0001",
+  "decision": "rejected",
+  "approver_binding_id": "BINDING-HUMAN-APPROVER-TEMPLATE",
+  "detailed_review_id": null,
+  "final_evaluation_id": null,
+  "control_plane_attestation": {
+    "attestation_id": "UNVERIFIED",
+    "issuer": "UNVERIFIED",
+    "store_uri": "UNCONFIGURED",
+    "verification_status": "unverified",
+    "evidence_ref": "UNVERIFIED"
+  },
+  "target": {
+    "project_id": "template-project",
+    "task_id": "TASK-TEMPLATE-0001",
+    "revision": "UNPINNED",
+    "artifact_set_digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+    "core_manifest_sha256": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "scope": [
+    "replace with the exact approval scope"
+  ],
+  "conditions": [],
+  "approved_gates": [],
+  "approved_operations": [],
+  "decided_at": "1970-01-01T00:00:00Z",
+  "expires_at": null,
+  "invalidated_by": [
+    "target_revision_change",
+    "artifact_digest_change",
+    "core_manifest_digest_change",
+    "scope_change",
+    "acceptance_criteria_change",
+    "risk_change",
+    "test_scope_change"
+  ]
+}

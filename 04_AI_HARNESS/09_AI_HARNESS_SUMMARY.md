@@ -33,6 +33,13 @@ Part IV — AI Harnessでは、AIと人間の協調を実現するフレーム�
 - 継続的な改善サイクル
 - バージョン管理
 
+### 4. AI Engineering OSへの拡張（Draft）
+
+- モデル名ではなく能力Roleへbinding
+- 共通CoreとProject固有Agent・Skillを分離
+- 事実、仮定、未確認、承認決定を状態化
+- 95点独立Review、読取専用総合評価、人間最終承認
+
 ## 次のステップ
 
 ```
@@ -44,7 +51,7 @@ Previous
 ← 08_PROMPT_ENGINEERING.md
 
 Next
-→ Part V — Quality
+→ 10_AI_ENGINEERING_OS.md
 
 AI Engineering OS First Edition
 Part IV — AI Harness

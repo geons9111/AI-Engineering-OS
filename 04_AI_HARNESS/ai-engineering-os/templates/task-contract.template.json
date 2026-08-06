@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.0.0",
+  "template_only": true,
+  "task_id": "TASK-TEMPLATE-0001",
+  "contract_version": 1,
+  "status": "draft",
+  "project": {
+    "project_id": "template-project",
+    "profile_version": "0.2.0-draft",
+    "profile_sha256": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+    "core_version": "0.2.0-draft",
+    "core_manifest_sha256": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "task_kind": "template-task",
+  "scope": {
+    "included": [
+      "replace with an explicit included scope"
+    ],
+    "excluded": []
+  },
+  "requirement_ids": [
+    "TEMPLATE-REQ-0001"
+  ],
+  "trace_ids": [
+    "TASK-TEMPLATE-0001"
+  ],
+  "authority_snapshot": [
+    {
+      "source_id": "SOURCE-TEMPLATE-REQUIREMENTS",
+      "revision": "UNPINNED",
+      "sha256": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "expected_artifacts": [
+    {
+      "artifact_id": "ARTIFACT-TEMPLATE-0001",
+      "path": "replace/with/canonical/path",
+      "acceptance_criteria": [
+        {
+          "ac_id": "AC-TEMPLATE-0001",
+          "statement": "replace with one measurable pass/fail condition",
+          "verification_ref": "VAL-TEMPLATE-0001"
+        }
+      ]
+    }
+  ],
+  "validations": [
+    {
+      "validation_id": "VAL-TEMPLATE-0001",
+      "acceptance_criterion_ids": [
+        "AC-TEMPLATE-0001"
+      ],
+      "kind": "artifact-validation",
+      "approved_command_ref": null,
+      "expected_result": "replace with a measurable expected result",
+      "required_evidence": "EVIDENCE-TEMPLATE-0001",
+      "status": "planned",
+      "execution_id": null,
+      "evidence_refs": []
+    }
+  ],
+  "operations": {
+    "allowed": [
+      "read",
+      "draft"
+    ],
+    "prohibited": [],
+    "protected": [
+      "baseline_change",
+      "external_system_write",
+      "merge_or_force_push",
+      "release_or_deploy",
+      "physical_operation",
+      "production_data_write"
+    ]
+  },
+  "uncertainty": {
+    "assumptions": [],
+    "unknowns": [],
+    "decisions_required": [],
+    "conflicts": []
+  },
+  "required_gates": [
+    "G0_PLAN"
+  ],
+  "author_binding_id": "BINDING-AUTHOR-TEMPLATE",
+  "created_at": "1970-01-01T00:00:00Z",
+  "completion": null
+}
